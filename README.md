@@ -17,10 +17,9 @@ Setup
 
 ```bash
 uv sync
-cp .env.example .env
 ```
 
-Edit `.env`:
+Create `.env`:
 
 ```bash
 GEMINI_API_KEY=your_api_key
